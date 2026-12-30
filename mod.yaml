@@ -1,0 +1,9 @@
+id: tu_nghe_tai_cau_truc
+name: Tứ Nghệ – Tái Cấu Trúc
+version: 1.3.0
+api_version: 1
+author: Người chơi
+description: |
+  Tái cấu trúc toàn diện hệ thống Tứ Nghệ, Linh Điền 7×7, Giao thương và Động phủ từ xa.
+  Bản gộp thêm vật phẩm Tạo Hóa Thiên Lô (vật phẩm và hình từ mod Thiên Mệnh Nghịch Thiên).
+script: main.js
